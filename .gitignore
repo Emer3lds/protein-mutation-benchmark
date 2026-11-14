@@ -1,0 +1,14 @@
+# Secrets: never upload
+.env
+
+# Big data files (ClinVar files are far over GitHub's 100 MB limit)
+data/clinvar*
+*.gz
+
+# Python and notebook clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Model checkpoints from fine-tuning later (too big for GitHub)
+checkpoints/
