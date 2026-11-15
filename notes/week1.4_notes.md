@@ -119,3 +119,16 @@ Wall time: 5.67 s
 
 
 ## Activity 3
+
+Method 1: ESMFold shape change -> RMSD + change in pLDDT near each mutation
+Learning to view the shape and pull pLDDT out of the file with our own code. This code will be reused in the future for every mutation.
+
+Average pLDDT 94.2; position 7 pLDDT 94.0.
+pLDDT is lowest at the ends, which makes sense bc the ends have less holding them in place and have variable positionings in real life.
+I think the pLDDT will be significantly lower than its neighbors at position 7 for the mutated hemoglobin. 
+    - Claude: pLDDT will stay high since its only one AA change. pLDDT answers the question "How sure am I about where these atoms sit" not whether a mutation is normal or harmful.
+plt.plot(x, y) makes the graph, x and y have to be same length lists
+plt.xlabel, plt.ylabel labels the axes
+plt.title makes title
+plt.savefig saves the graph as png
+plt.show shows graph
