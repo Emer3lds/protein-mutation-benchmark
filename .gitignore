@@ -12,3 +12,10 @@ __pycache__/
 
 # Model checkpoints from fine-tuning later (too big for GitHub)
 checkpoints/
+
+# Private: Claude Code instructions and plan
+CLAUDE.md
+docs/
+
+# Personal notes
+personal-notes/

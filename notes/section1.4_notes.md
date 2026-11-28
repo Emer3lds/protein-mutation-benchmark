@@ -30,6 +30,8 @@ Run ESMFold on normal HBB.
 1. load ESMFold through Hugging Face
 2. give it HBB sequence
 
+section1.4_esmfold.ipynb
+
 !pip install -q transformers accelerate
     - transformers is Hugging Face's library for AI models. (-q just hides most of the install messages)
 
@@ -132,3 +134,20 @@ plt.xlabel, plt.ylabel labels the axes
 plt.title makes title
 plt.savefig saves the graph as png
 plt.show shows graph
+
+## Activity 4
+Part A: compare ESMFold's predicted structure to the one from the PDB using rcsb.org
+Part B: write our own code to compare two structures using Biopython. We will use this later to compare ESMFold's predicted normal structures to ESMFold's predicted mutated structures
+
+Using Bio.PDB in Biopython
+- Bio.PDB is one of the modules in Biopython, used to work with 3D protein structures
+- When you download a protein structure, you might get a .pdb or .cif file. These files contain information about the protein's 3D coordinates: where its atoms are located in three-dimensional space. Biopython organizes this information into a hierarchy of Python objects:
+
+    Structure -> Model -> Chain -> Residue -> Atom
+
+section1.4_rmsd.ipynb
+
+Part A: compared 2HHB from the PDB with the ESMFold predicted structure. got RMSD of 0.62
+
+Part B: wrote code using Biopython to compare the same two structures. need this code so that later we can use it to run many different comparisions of ESMFold's predictions of the regular structure vs the mutated structure. Got the same RMSD of 0.62.
+
